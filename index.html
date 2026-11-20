@@ -573,6 +573,28 @@ footer { color: var(--muted); font-size: 14px; border-top: 1px solid var(--line)
           <div class="j"><span class="dot">5</span><b>Ending</b><span>Therapy report, assessment report, consultation, or referral, with a follow-up date.</span></div>
         </div>
 
+        <h3 id="therapy-flow">Who does what, on the web and on the phone</h3>
+        <p>Staff work in the browser, at lihiq-tech.dev. The person coming to the center uses the phone app. Booking stays with the center, as in the SOP: people do not pick a time themselves. They reach the center, the center books, and the app shows them what is booked.</p>
+        <div class="table-wrap">
+          <table>
+            <thead><tr><th>Step</th><th>Who</th><th>Web (staff, in the browser)</th><th>Phone app (the person)</th></tr></thead>
+            <tbody>
+              <tr><td>1. First contact</td><td>The person</td><td>Front desk logs a call, walk-in or referral on <b>Therapy cases</b>. A referral letter is filed sealed; only the director opens it.</td><td><b>New here? Register</b>, for themselves or their child. Or the online form link, which replaces the Google Form.</td></tr>
+              <tr><td>2. The request becomes a case</td><td>Front desk</td><td><b>Online requests</b> lists each form answer and each app registration (marked <i>From the app</i>). Press <b>Make a case</b>.</td><td>Nothing yet. A registration shows nothing in the app until the front desk gives access.</td></tr>
+              <tr><td>3. App access</td><td>Front desk</td><td>On the person's record, <b>Patient app access</b>: email and first password, or <b>Phone code only, no email</b>.</td><td>Sign in with email, or with the code sent to the phone on the record.</td></tr>
+              <tr><td>4. Screening or assessment</td><td>Clinical director</td><td>Assigns the first step and books its time with the professional. A clash with the therapist's time is refused.</td><td>Sessions shows the journey at <i>First meeting</i>, with the time once it is booked.</td></tr>
+              <tr><td>5. Result and match</td><td>Professional, then director</td><td>The professional writes the result. The director matches the therapist and the program.</td><td>The journey moves to <i>Matched</i> and names the therapist.</td></tr>
+              <tr><td>6. Consent</td><td>Front desk</td><td>Records who signed. No session can be booked before it.</td><td>Sessions says the consent form is still to sign, then when it was signed.</td></tr>
+              <tr><td>7. Booking sessions</td><td>Front desk or therapist</td><td>One session or a weekly series, with the fee sent to the cashier.</td><td>Home shows the next session, how soon it is, and the fee. A notice says it was booked.</td></tr>
+              <tr><td>8. Paying before the session</td><td>The person, or the cashier</td><td>The cashier takes the fee at the desk. With "paid before" on, an unpaid session cannot be marked attended.</td><td><b>Pay</b> with telebirr or CBE Birr. On the test server this is a test payment.</td></tr>
+              <tr><td>9. Another time or cancel</td><td>The person, then the front desk</td><td>The session shows <i>Asks for another time</i> with the times that suit. The front desk moves it, which clears the ask.</td><td><b>Ask for another time</b> or <b>Cancel</b> with a reason. A notice gives the new time.</td></tr>
+              <tr><td>10. The session</td><td>Therapist</td><td>Marks it attended or no-show, writes the note, the plan or the ILP.</td><td>The session moves to Past, marked Attended or Missed. Notes and plans are never shown in the app.</td></tr>
+              <tr><td>11. Ending and follow-up</td><td>Therapist, director</td><td>Therapy report, assessment report, consultation or referral, with a follow-up date.</td><td>The journey shows <i>Ending</i> and the follow-up date.</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p>To test both sides at once, keep the browser open as the front desk or therapist, and the phone signed in as a TEST person. After each step on the web, pull down on the phone screen to refresh and check the app shows the change.</p>
+
         <div class="duo">
           <div class="card"><h3>Working on the test server now</h3><ul>
             <li><b>Case board per unit</b> that replaces the Adult and Child client trackers, with stage counts, search and an Excel download.</li>
@@ -625,7 +647,7 @@ footer { color: var(--muted); font-size: 14px; border-top: 1px solid var(--line)
         </div>
 
         <div class="card" id="therapy-test"><h3>How to test the Abrihot part</h3>
-          <p>Five scenarios are at the end of <a href="#test">Test it yourself</a>, scenarios 17 to 21. Run them in this order, each with the people it names.</p>
+          <p>Five scenarios are at the end of <a href="#test">Test it yourself</a>, scenarios 17 to 21. Run them in this order, each with the people it names. <a href="#therapy-flow">Who does what, on the web and on the phone</a> shows which side each step happens on.</p>
           <ol>
             <li><b>Set up:</b> the administrator chooses Hospital with a therapy unit and creates the four sign-ins.</li>
             <li><b>Contact to a matched therapist:</b> front desk, clinical director and therapist.</li>

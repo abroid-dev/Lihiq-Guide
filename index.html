@@ -240,7 +240,7 @@ footer { color: var(--muted); font-size: 14px; border-top: 1px solid var(--line)
       <a href="#next"><span class="n">13</span>Next steps</a>
     </nav>
     <div class="rail-foot">
-      <span>Updated 9 November 2026</span>
+      <span>Updated 20 November 2026</span>
       <button class="theme-btn" id="theme-btn" type="button">Switch to dark</button>
     </div>
   </aside>
@@ -583,6 +583,9 @@ footer { color: var(--muted); font-size: 14px; border-top: 1px solid var(--line)
             <li><b>Online registration form</b> in English and Amharic, which replaces the Google Form. Each answer waits for the front desk to make it a case.</li>
             <li><b>Referral letters</b> are filed unopened by the front desk; only the director opens them.</li>
             <li><b>Coded client names</b> for managers and the quality lead, and a <b>report</b> with each unit's funnel, waiting time, no-show rate and each therapist's load.</li>
+            <li><b>The client app</b> (new, 20 November): the client sees where the case stands, the sessions and the fee, pays before the session, asks for another time or cancels. See <a href="#therapy-app">The client app</a> below.</li>
+            <li><b>Register from the app</b> (new): a new client, or a parent for a child, registers in the app. It waits under Online requests marked <i>From the app</i>, like the online form.</li>
+            <li><b>App access by phone code</b> (new): on the client's record the front desk can give app access with <i>Phone code only, no email</i>, for a client who has a phone but no email.</li>
           </ul></div>
           <div class="card"><h3>Not built yet</h3><ul>
             <li>The center's own <b>screening and assessment result forms</b>. Today the form is generic: concern, summary, risk, recommendation.</li>
@@ -591,22 +594,50 @@ footer { color: var(--muted); font-size: 14px; border-top: 1px solid var(--line)
             <li><b>Package or monthly billing</b> (for example a monthly RITP fee). Today each session is its own charge.</li>
             <li><b>Staff screens in Amharic.</b> The online form already has Amharic.</li>
             <li><b>Video sessions.</b></li>
+            <li><b>The iPhone version of the client app.</b> It is set up and is built on a Mac; the Android app is ready to test.</li>
+            <li><b>Real SMS on the test server.</b> No SMS account is connected, so sign-in codes are not sent to phones yet (see below).</li>
           </ul></div>
         </div>
 
+        <div class="card" id="therapy-app"><h3>The client app (Android, for testing)</h3>
+          <p>Abrihot's clients can follow their care on their phone. The test app is an Android file (APK) that Abraham sends in the group, named <b>LihiqHIS-client-1.1.0.apk</b>. It connects to the test server, lihiq-tech.dev.</p>
+          <h4>Install it</h4>
+          <ol>
+            <li>Open the file on an Android phone, from Telegram or the Files app.</li>
+            <li>If the phone asks, allow <b>Install unknown apps</b> for the app you opened it from, then go back and press <b>Install</b>. The phone may warn that the app is not from the Play Store; that is expected for a test version.</li>
+            <li>Open <b>LihiqHIS</b>. The first screen says Welcome.</li>
+          </ol>
+          <h4>Sign in</h4>
+          <ul>
+            <li><b>With email (easiest for testing):</b> the front desk opens the client's record, <i>Patient app access</i>, and gives an email and a first password. In the app, press <i>Sign in with email instead</i>.</li>
+            <li><b>With a phone code:</b> the phone must be on the client's record, and the front desk gives access with <i>Phone code only, no email</i>. On the test server no SMS is sent yet: the app says so, and Abraham reads the code from the server and gives it to you.</li>
+            <li><b>New here?</b> At the bottom of the sign-in screen, a new client registers: for themselves or for their child, the name, sex, date of birth and phone, what brings them, and the times that suit them. This works once the administrator turns on <i>New clients can register from the patient app</i>.</li>
+          </ul>
+          <h4>What the client sees</h4>
+          <ul>
+            <li><b>Home:</b> the next session, how soon it is, the therapist, and the fee with a <b>Pay</b> button when it is still to pay.</li>
+            <li><b>Sessions:</b> where the case stands (first meeting, matched, sessions, ending), the consent still to sign, and upcoming and past sessions.</li>
+            <li><b>A session:</b> pay with telebirr or CBE Birr, <b>Ask for another time</b> (pick the days and times that suit, the front desk sees the ask on the session and moves it), or <b>Cancel</b> with a reason.</li>
+            <li><b>Notices</b> when the center books, moves or cancels a session.</li>
+            <li><b>Amharic or English</b>, with the button at the top. In Amharic, dates are in the Ethiopian calendar and times in Ethiopian time (for example ጠዋት 3:00 for 09:00). In English, dates are Gregorian, marked GC. In the profile, the client can choose Ethiopian, Gregorian or both, for the calendar and the clock separately.</li>
+          </ul>
+          <p><b>Please note:</b> payments on the test server are test payments; the app says so and no money moves. Session notes, plans and reports never appear in the app. Use made-up client names that start with TEST.</p>
+        </div>
+
         <div class="card" id="therapy-test"><h3>How to test the Abrihot part</h3>
-          <p>Four scenarios are at the end of <a href="#test">Test it yourself</a>, scenarios 17 to 20. Run them in this order, each with the people it names.</p>
+          <p>Five scenarios are at the end of <a href="#test">Test it yourself</a>, scenarios 17 to 21. Run them in this order, each with the people it names.</p>
           <ol>
             <li><b>Set up:</b> the administrator chooses Hospital with a therapy unit and creates the four sign-ins.</li>
             <li><b>Contact to a matched therapist:</b> front desk, clinical director and therapist.</li>
             <li><b>Sessions, payment, notes and the ending:</b> front desk, cashier, therapist and director.</li>
             <li><b>The online form, referral letter, coded names and the report.</b></li>
+            <li><b>The client app:</b> install it, register, sign in, pay, ask for another time and cancel. Front desk, therapist and a client with an Android phone.</li>
           </ol>
           <p><b>Please note:</b> choose <b>Hospital with a therapy unit</b>, not Therapy center, while the hospital is also being tested. Every hospital desk then works as before; the front desk only gains Therapy cases on its menu. The option Therapy center is for a psychology center such as Abrihot, where all staff start on Therapy cases. Use made-up client names that start with TEST.</p>
           <p>For each scenario, tick the steps, mark Passed or Issue, and write what went wrong with a screenshot and the name of the person you were signed in as.</p>
         </div>
 
-        <div class="callout"><b>For the administrator:</b> Facility workflow, <b>Kind of facility</b>, choose Therapy center (a psychology center) or Hospital with a therapy unit (a hospital that also has one). Then set each unit's first step, session length and fee, whether a session is paid before, and whether consent comes first. The same page opens the online form and gives its link. In Access, create people as Clinical director, Therapist or Therapy center manager.</div>
+        <div class="callout"><b>For the administrator:</b> Facility workflow, <b>Kind of facility</b>, choose Therapy center (a psychology center) or Hospital with a therapy unit (a hospital that also has one). Then set each unit's first step, session length and fee, whether a session is paid before, and whether consent comes first. The same page opens the online form and gives its link, and has the switch <b>New clients can register from the patient app</b>. In Access, create people as Clinical director, Therapist or Therapy center manager.</div>
 
         <h3>Questions for Abrihot</h3>
         <p>We read the SOPs, the therapy cycle and the welcome flyer and answered what they already tell us. For each point below, please correct us if we are wrong. Where we have no answer, we need it from Abrihot.</p>
@@ -671,16 +702,16 @@ footer { color: var(--muted); font-size: 14px; border-top: 1px solid var(--line)
       <section id="test" data-sec>
         <div class="sec-head">
           <p class="eyebrow">09 · Test it yourself</p>
-          <h2>Twenty scenarios for your staff</h2>
-          <p>Run these on the pilot system. Tick each step as you go, then mark the scenario Passed or Issue and add a note. Your ticks and notes stay in this browser only. Every scenario also has an automated version: the first fourteen passed on 16 October 2026, the patient app on 22 October 2026, free care on 26 October 2026, and the four Abrihot scenarios on 9 November 2026.</p>
+          <h2>Twenty-one scenarios for your staff</h2>
+          <p>Run these on the pilot system. Tick each step as you go, then mark the scenario Passed or Issue and add a note. Your ticks and notes stay in this browser only. Every scenario also has an automated version: the first fourteen passed on 16 October 2026, the patient app on 22 October 2026, free care on 26 October 2026, the four Abrihot scenarios on 9 November 2026, and the Abrihot client app on 20 November 2026.</p>
         </div>
         <div class="progress">
           <div class="progress-top">
-            <b id="prog-text">0 of 20 scenarios tested</b>
+            <b id="prog-text">0 of 21 scenarios tested</b>
             <button class="link-btn" type="button" id="reset-btn">Clear my ticks and notes</button>
           </div>
           <div class="meter" aria-hidden="true"><i class="m-pass" id="m-pass" style="width:0%"></i><i class="m-issue" id="m-issue" style="width:0%"></i></div>
-          <div class="legend"><span id="lg-pass">0 passed</span><span id="lg-issue">0 with an issue</span><span id="lg-left">20 to go</span></div>
+          <div class="legend"><span id="lg-pass">0 passed</span><span id="lg-issue">0 with an issue</span><span id="lg-left">21 to go</span></div>
           <div id="reset-confirm" class="verdict" hidden>
             <span>Clear every tick and note on this page?</span>
             <button class="vbtn issue" aria-pressed="true" type="button" id="reset-yes">Clear</button>
@@ -871,8 +902,11 @@ const DESKS = [
     'See visits, diagnoses, prescriptions and lab results. A panel such as CBC shows each measurement with its normal range and flag.',
     'See sick notes and referral letters with their numbers (for example SN-2026-000123), so an employer or another hospital can ask the hospital to confirm them.',
     'Book an appointment, and cancel a booking that is no longer needed.',
-    'With no connection, the app says so and offers to try again, without signing the patient out.'],
-    rules: ['A patient account sees only that patient\'s own record and can never open staff screens.', 'Only a booking that is still ahead and not yet checked in can be cancelled from the app.', 'Signing out ends the sign-in on that phone.', 'Only patient accounts can stay signed in on a phone; staff keep their normal sign-in.'] },
+    'With no connection, the app says so and offers to try again, without signing the patient out.',
+    'Sign in with a code sent to the phone on the record, or with email. A new client of a therapy center can register from the app.',
+    'At a therapy center: the next session, the journey of the case, paying a session before it, asking for another time and cancelling.',
+    'Dates in the Ethiopian and Gregorian calendars and times in Ethiopian time, following the language or the patient\'s own choice.'],
+    rules: ['A patient account sees only that patient\'s own record and can never open staff screens.', 'A registration from the app is only a request: the front desk makes the record and gives app access before anything is shown.', 'Therapy notes, plans and reports are never shown in the app.', 'Only a booking that is still ahead and not yet checked in can be cancelled from the app.', 'Signing out ends the sign-in on that phone.', 'Only patient accounts can stay signed in on a phone; staff keep their normal sign-in.'] },
 ];
 
 const SCENARIOS = [
@@ -958,6 +992,15 @@ const SCENARIOS = [
     'Manager: open Therapy cases. Open the Report tab and download the Excel file.',
     'Administrator: press New link, and try the old link.'],
     expect: 'The empty form shows what is missing, in the chosen language. The answer waits as an online request until the front desk makes it a case. The front desk can file the letter but not open it. The manager sees a client code, not the name or phone, and the report shows counts only. The old link no longer works.' },
+  { t: 'Abrihot: the client app', who: 'Administrator, front desk, therapist or director, a client with an Android phone · about 25 minutes', steps: [
+    'Install the file LihiqHIS-client-1.1.0.apk on an Android phone (see The client app in the Abrihot section) and open it.',
+    'Administrator: on Facility workflow, tick "New clients can register from the patient app". On the phone: press Register, choose For my child, fill in the child and the parent, pick Weekday afternoons and send.',
+    'Front desk: open Online requests. The request says From the app. Press Make a case.',
+    'Front desk: on a client\'s record, give app access by email and password, or with Phone code only (ask Abraham for the code on the test server). On the phone: sign in.',
+    'Front desk or therapist: book a session with a fee. On the phone: the next session is on Home with its fee. Press Pay, choose telebirr and pay.',
+    'On the phone: open the session, press Ask for another time, pick Weekday mornings and send. Front desk: open the session, see the ask, and move it. On the phone: see the notice with the new time.',
+    'On the phone: cancel a second session with the reason Travelling. Switch to Amharic, then in the profile try the calendar and the clock choices.'],
+    expect: 'The registration waits as an online request and nothing is shown in the app until the desk gives access. After paying, the fee shows as paid (a test payment, no money moves). The desk sees the ask for another time on the session, and moving it clears the ask and sends the client a notice. The cancelled session moves to Past and its unpaid fee is dropped. In Amharic the dates are Ethiopian and the times Ethiopian time. No session note or plan is ever shown in the app.' },
 ];
 
 const GAPS = [
@@ -976,6 +1019,7 @@ const GAPS = [
   { t: 'Test server online', w: 'The full system installed with the server package on a secured test server, with the price list, tests, medicines and settings loaded. Demo accounts are off, the nightly encrypted backup runs, and a backup was restored and checked.', s: 'done', d: '3 Nov' },
   { t: 'Inpatient: step away and return to the same bed', w: 'A patient can go to theatre, emergency, imaging, lab or another place and come back to the same bed. The administrator chooses the places each hospital offers.', s: 'done', d: '9 Nov' },
   { t: 'Abrihot therapy center', w: 'Contact, screening, therapist match, sessions and ending, with an online registration form in Amharic and English. A hospital can run a therapy unit beside its desks.', s: 'done', d: '9 Nov' },
+  { t: 'Abrihot client app', w: 'Android app for the center\'s clients: the next session and its fee, paying before the session, asking for another time, cancelling, notices, the journey of the case, registering from the app, sign-in by phone code, and dates in both calendars with Ethiopian time.', s: 'done', d: '20 Nov' },
   { t: 'Sign-in with a hospital code', w: 'Asked only when the same email exists in two hospitals. The patient app and the clinical app ask for it the same way.', s: 'done', d: '12 Nov' },
   { t: 'Sharing records with other systems (FHIR), read and search', w: 'Patients, visits, staff, the hospital and branches, allergies, diagnoses, vitals, lab results and prescriptions, using the Ministry\'s Ethiopian patient profile. Checked with the official validator: no errors. Codes are not yet checked against a terminology server.', s: 'done', d: '12 Nov' },
   { t: 'Amharic staff screens', w: 'Staff working in their own language. The patient app already has Amharic.', s: 'plan' },

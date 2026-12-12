@@ -240,7 +240,7 @@ footer { color: var(--muted); font-size: 14px; border-top: 1px solid var(--line)
       <a href="#next"><span class="n">13</span>Next steps</a>
     </nav>
     <div class="rail-foot">
-      <span>Updated 20 November 2026</span>
+      <span>Updated 12 December 2026</span>
       <button class="theme-btn" id="theme-btn" type="button">Switch to dark</button>
     </div>
   </aside>
@@ -660,6 +660,32 @@ footer { color: var(--muted); font-size: 14px; border-top: 1px solid var(--line)
         </div>
 
         <div class="callout"><b>For the administrator:</b> Facility workflow, <b>Kind of facility</b>, choose Therapy center (a psychology center) or Hospital with a therapy unit (a hospital that also has one). Then set each unit's first step, session length and fee, whether a session is paid before, and whether consent comes first. The same page opens the online form and gives its link, and has the switch <b>New clients can register from the patient app</b>. In Access, create people as Clinical director, Therapist or Therapy center manager.</div>
+
+        <h3 id="therapy-privacy">Privacy in the client app: what Abrihot asked for</h3>
+        <p>Abrihot's new documents (the discussion points, the adult client app architecture and the master blueprint) put privacy first. The biggest risk is not a hacker. It is someone in the family picking up the client's phone and finding out they see a psychologist. These are the rules we build to, and where each one stands today.</p>
+        <div class="duo">
+          <div class="card"><h3>Already in Lihiq</h3><ul>
+            <li><b>Plain notices.</b> A notice only says a session was booked, moved or cancelled. Nothing clinical.</li>
+            <li><b>Notes stay off the phone.</b> Session notes, plans and reports never appear in the app.</li>
+            <li><b>Clinical text for the treating team only.</b> Only the client's therapists and the clinical director read it. Managers and the quality lead see a client code, not the name.</li>
+            <li><b>Sealed referral letters.</b> The front desk files them unopened; only the director opens them.</li>
+            <li><b>Sign-in with a phone code</b>, with no email needed.</li>
+            <li><b>Every change is in the audit trail</b>, with who did it and when.</li>
+            <li><b>An encrypted backup every night.</b></li>
+          </ul></div>
+          <div class="card"><h3>Still to build</h3><ul>
+            <li><b>A web version</b>, so nothing has to be installed and no icon shows on the home screen. The browser still keeps a history, so the neutral name below matters just as much.</li>
+            <li><b>A neutral name and page title</b>, without "psychological" or "therapy".</li>
+            <li><b>A PIN lock</b>, sign-out when the phone is left idle, and a quick exit button that jumps to a neutral page.</li>
+            <li><b>Information first:</b> read about the center and ask for the free screening before giving any details.</li>
+            <li><b>A confidentiality and consent page</b> in the app: what is kept private, the limits of that, and what the client agreed to.</li>
+            <li><b>For under 18s</b>, the young person's own agreement plus the parent's permission.</li>
+            <li><b>The client's permission for each referral</b> to a hospital or a medication partner, with a record of what was shared.</li>
+            <li><b>A privacy notice</b>, and a way for the client to see their data and ask for a correction.</li>
+          </ul></div>
+        </div>
+        <div class="callout"><b>Where the real leaks are: text messages.</b> Sign-in codes, reminders and telebirr or CBE Birr payment messages all land in the phone's inbox under a sender name. On an iPhone, reminders from a web app mostly have to go by SMS, because web notifications there only work after the app is added to the home screen. So the SMS sender name, the payment merchant name and every reminder must be neutral, for example "Your appointment is tomorrow at 3:00", with nothing clinical in it.</div>
+        <div class="callout"><b>About HIPAA:</b> the discussion points ask for HIPAA. It is a United States law, so it is a good checklist but does not apply in Ethiopia by itself. Ethiopia has its own personal data protection law from 2024. Abrihot's lawyer should confirm what it requires, especially where the data may be stored.</div>
 
         <h3>Questions for Abrihot</h3>
         <p>We read the SOPs, the therapy cycle and the welcome flyer and answered what they already tell us. For each point below, please correct us if we are wrong. Where we have no answer, we need it from Abrihot.</p>

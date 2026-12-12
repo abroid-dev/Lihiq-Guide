@@ -232,12 +232,13 @@ footer { color: var(--muted); font-size: 14px; border-top: 1px solid var(--line)
       <a href="#testflow"><span class="n">05</span>How we test now</a>
       <a href="#inpatient"><span class="n">06</span>Inpatient flow</a>
       <a href="#therapy"><span class="n">07</span>Abrihot</a>
-      <a href="#interop"><span class="n">08</span>Hospitals and data sharing</a>
-      <a href="#test"><span class="n">09</span>Test it yourself</a>
-      <a href="#admin"><span class="n">10</span>Administrator</a>
-      <a href="#safety"><span class="n">11</span>Safety</a>
-      <a href="#bahmni"><span class="n">12</span>Bahmni</a>
-      <a href="#next"><span class="n">13</span>Next steps</a>
+      <a href="#abrihot-questions"><span class="n">08</span>Abrihot questions</a>
+      <a href="#interop"><span class="n">09</span>Hospitals and data sharing</a>
+      <a href="#test"><span class="n">10</span>Test it yourself</a>
+      <a href="#admin"><span class="n">11</span>Administrator</a>
+      <a href="#safety"><span class="n">12</span>Safety</a>
+      <a href="#bahmni"><span class="n">13</span>Bahmni</a>
+      <a href="#next"><span class="n">14</span>Next steps</a>
     </nav>
     <div class="rail-foot">
       <span>Updated 12 December 2026</span>
@@ -254,6 +255,7 @@ footer { color: var(--muted); font-size: 14px; border-top: 1px solid var(--line)
     <a href="#testflow">Test flow</a>
     <a href="#inpatient">Inpatient</a>
     <a href="#therapy">Abrihot</a>
+    <a href="#abrihot-questions">Abrihot questions</a>
     <a href="#test">Scenarios</a>
     <a href="#admin">Admin</a>
     <a href="#safety">Safety</a>
@@ -661,72 +663,77 @@ footer { color: var(--muted); font-size: 14px; border-top: 1px solid var(--line)
 
         <div class="callout"><b>For the administrator:</b> Facility workflow, <b>Kind of facility</b>, choose Therapy center (a psychology center) or Hospital with a therapy unit (a hospital that also has one). Then set each unit's first step, session length and fee, whether a session is paid before, and whether consent comes first. The same page opens the online form and gives its link, and has the switch <b>New clients can register from the patient app</b>. In Access, create people as Clinical director, Therapist or Therapy center manager.</div>
 
-        <h3 id="therapy-privacy">Privacy in the client app: what Abrihot asked for</h3>
-        <p>Abrihot's new documents (the discussion points, the adult client app architecture and the master blueprint) put privacy first. The biggest risk is not a hacker. It is someone in the family picking up the client's phone and finding out they see a psychologist. These are the rules we build to, and where each one stands today.</p>
+        <div class="callout"><b>Questions for Abrihot</b> are all in one place now: <a href="#abrihot-questions">the next section</a>.</div>
+      </section>
+
+      <section id="abrihot-questions" data-sec>
+        <div class="sec-head">
+          <p class="eyebrow">08 · Abrihot questions</p>
+          <h2>Questions for Abrihot, in one place</h2>
+          <p>Each question has what we suggest. Please answer yes, or tell us what to change. Privacy comes first, because the biggest risk is someone at home picking up the client's phone.</p>
+        </div>
         <div class="duo">
-          <div class="card"><h3>Already in Lihiq</h3><ul>
-            <li><b>Plain notices.</b> A notice only says a session was booked, moved or cancelled. Nothing clinical.</li>
-            <li><b>Notes stay off the phone.</b> Session notes, plans and reports never appear in the app.</li>
-            <li><b>Clinical text for the treating team only.</b> Only the client's therapists and the clinical director read it. Managers and the quality lead see a client code, not the name.</li>
-            <li><b>Sealed referral letters.</b> The front desk files them unopened; only the director opens them.</li>
-            <li><b>Sign-in with a phone code</b>, with no email needed.</li>
-            <li><b>Every change is in the audit trail</b>, with who did it and when.</li>
-            <li><b>An encrypted backup every night.</b></li>
+          <div class="card"><h3>Privacy already in Lihiq</h3><ul>
+            <li>Notices say nothing clinical.</li>
+            <li>Notes and reports never show in the app.</li>
+            <li>Only the client's therapists and the director read notes.</li>
+            <li>Managers see a code, not the name.</li>
+            <li>Referral letters stay sealed.</li>
+            <li>Every change is logged, and backups are encrypted.</li>
           </ul></div>
-          <div class="card"><h3>Still to build</h3><ul>
-            <li><b>A web version</b>, so nothing has to be installed and no icon shows on the home screen. The browser still keeps a history, so the neutral name below matters just as much.</li>
-            <li><b>A neutral name and page title</b>, without "psychological" or "therapy".</li>
-            <li><b>A PIN lock</b>, sign-out when the phone is left idle, and a quick exit button that jumps to a neutral page.</li>
-            <li><b>Information first:</b> read about the center and ask for the free screening before giving any details.</li>
-            <li><b>A confidentiality and consent page</b> in the app: what is kept private, the limits of that, and what the client agreed to.</li>
-            <li><b>For under 18s</b>, the young person's own agreement plus the parent's permission.</li>
-            <li><b>The client's permission for each referral</b> to a hospital or a medication partner, with a record of what was shared.</li>
-            <li><b>A privacy notice</b>, and a way for the client to see their data and ask for a correction.</li>
+          <div class="card"><h3>Privacy still to build</h3><ul>
+            <li>A web version, nothing to install.</li>
+            <li>A neutral name and page title.</li>
+            <li>PIN lock, sign-out when idle, quick exit.</li>
+            <li>Read and ask for screening before giving details.</li>
+            <li>A consent page that says what stays private and its limits.</li>
+            <li>The client's permission for every referral.</li>
           </ul></div>
         </div>
-        <div class="callout"><b>Where the real leaks are: text messages.</b> Sign-in codes, reminders and telebirr or CBE Birr payment messages all land in the phone's inbox under a sender name. On an iPhone, reminders from a web app mostly have to go by SMS, because web notifications there only work after the app is added to the home screen. So the SMS sender name, the payment merchant name and every reminder must be neutral, for example "Your appointment is tomorrow at 3:00", with nothing clinical in it.</div>
-        <div class="callout"><b>About HIPAA:</b> the discussion points ask for HIPAA. It is a United States law, so it is a good checklist but does not apply in Ethiopia by itself. Ethiopia has its own personal data protection law from 2024. Abrihot's lawyer should confirm what it requires, especially where the data may be stored.</div>
-
-        <h3>Questions for Abrihot</h3>
-        <p>We read the SOPs, the therapy cycle and the welcome flyer and answered what they already tell us. For each point below, please correct us if we are wrong. Where we have no answer, we need it from Abrihot.</p>
+        <div class="callout"><b>Watch the text messages.</b> Sign-in codes, reminders and telebirr or CBE Birr messages show a sender name in the phone's inbox, so all of them must be neutral. HIPAA, which your documents mention, is a US law; Ethiopia has its own data protection law from 2024, and your lawyer should confirm it.</div>
+        <h3>Privacy</h3>
         <div class="road">
-          <div class="r"><span class="k">1</span><div><b>Your forms and trackers</b><p><b>We need from Abrihot:</b> a blank copy of the Google Form and of the Adult unit, Child unit, Therapist communication and Child sessional trackers, so we match every field and column. The SOPs name these trackers but do not list their columns.</p></div></div>
-          <div class="r"><span class="k">2</span><div><b>The result forms</b><p><b>We need from Abrihot:</b> the screening result form, the assessment result form and the referral form. The SOP says they are sent by e-mail as a file that can be copied and pasted. Until we have them, Lihiq uses a generic result: concern, summary, risk, recommendation.</p></div></div>
-          <div class="r"><span class="k">3</span><div><b>Prices and payment</b><p><b>From your documents:</b> the adult screening is free (flyer), and the client pays in advance, with the front desk checking before each session (SOP). Lihiq works this way now.</p><p><b>We need from Abrihot:</b> the session fee for each unit, whether the Child assessment is free like the adult screening, and whether RITP is paid by session, by package or monthly.</p></div></div>
-          <div class="r"><span class="k">4</span><div><b>Change of therapist</b><p><b>From your documents:</b> a client can change therapist at any time and can contact the client case manager for help (flyer). Lihiq lets the clinical director make the change, with a reason, and keeps the history.</p><p><b>We need from Abrihot:</b> whether the case manager may also approve it.</p></div></div>
-          <div class="r"><span class="k">5</span><div><b>Online sessions</b><p><b>From your documents:</b> nothing mentions video. We assume sessions are in person, so Lihiq has no video link.</p><p><b>We need from Abrihot:</b> confirmation.</p></div></div>
-          <div class="r"><span class="k">6</span><div><b>Consent</b><p><b>From your documents:</b> the client signs a consent form before choosing a time and paying (SOP). Lihiq records who signed and will not book a session before that.</p><p><b>We need from Abrihot:</b> whether it is signed on paper or on a tablet. We suggest paper first, recorded by the front desk.</p></div></div>
-          <div class="r"><span class="k">7</span><div><b>Reports</b><p><b>From your documents:</b> the front desk reports to the operations manager, the clinical directors to the general manager, and the service quality lead to the general manager and the executive (SOP). Lihiq's report counts each unit's contacts, waiting time, matches, no-shows and therapist load, for any date range, with Excel.</p><p><b>We need from Abrihot:</b> one report they use today, so we match its layout.</p></div></div>
-          <div class="r"><span class="k">8</span><div><b>Who sees names</b><p><b>From your documents:</b> the flyer promises that client information is coded and protected. We assume the operations manager, the service quality lead and the general manager see a client code, not the name. Front desk, the director and the client's own therapists see names.</p><p><b>We need from Abrihot:</b> confirmation.</p></div></div>
-          <div class="r"><span class="k">9</span><div><b>The online form</b><p><b>From your documents:</b> the Google Form sent through the client's preferred app is the first step today (flyer). We suggest using both in the first weeks, then moving to the Lihiq link when the front desk is comfortable.</p><p><b>We need from Abrihot:</b> agreement.</p></div></div>
+          <div class="r"><span class="k">1</span><div><b>What name should show in the browser, as the SMS sender and on payment messages?</b><p>We suggest a name with no word like psychology or therapy. Is &quot;Abrihot&quot; itself discreet enough? The SMS name must be registered, so we need it early.</p></div></div>
+          <div class="r"><span class="k">2</span><div><b>What is the least a client must give to start?</b><p>We suggest a phone number and a first name or nickname. The full name only when a company pays or for a referral.</p></div></div>
+          <div class="r"><span class="k">3</span><div><b>Who sees the client's real name?</b><p>We suggest the front desk, the clinical director and the client's own therapists. Managers see a code.</p></div></div>
+          <div class="r"><span class="k">4</span><div><b>What can the client see in the app?</b><p>Today: session dates, the therapist and the fee, never notes. May a plan or progress report be shared when the therapist chooses?</p></div></div>
+          <div class="r"><span class="k">5</span><div><b>When may staff break confidentiality, and who decides?</b><p>We suggest risk of serious harm, abuse of a child or a court order, decided by the clinical director. Please send the wording for the consent page.</p></div></div>
+          <div class="r"><span class="k">6</span><div><b>May the center ask for an emergency contact when screening shows high risk?</b><p>We suggest yes, with the client's agreement.</p></div></div>
+          <div class="r"><span class="k">7</span><div><b>When another person or a company pays, what do they see?</b><p>We suggest the date, the number of sessions and the amount. Nothing about the therapist or the service.</p></div></div>
+          <div class="r"><span class="k">8</span><div><b>PIN lock: optional or required? After how many minutes should the app sign out?</b><p>We suggest an optional PIN and a quick exit button.</p></div></div>
+          <div class="r"><span class="k">9</span><div><b>How long are records kept, and may a client ask for deletion?</b><p>Your lawyer should confirm this under Ethiopian law.</p></div></div>
+          <div class="r"><span class="k">10</span><div><b>Must the data stay inside Ethiopia? Who at Abrihot is told first if data leaks?</b><p>Lihiq opens a client record only with your written permission, and every opening is logged.</p></div></div>
         </div>
-
-        <h3 id="therapy-app-questions">Questions on the client app, privacy and payment</h3>
-        <p>These come from Abrihot's new documents: the discussion points, the adult client app architecture and the master blueprint. The documents do not always agree, so we say what each one says and what we suggest. Privacy comes first.</p>
+        <h3>The app and the service</h3>
         <div class="road">
-          <div class="r"><span class="k">10</span><div><b>Web app or phone app?</b><p><b>From your documents:</b> the discussion points choose a web app with no download, for privacy. The app architecture calls it a mobile app. Lihiq's client app is Android today, and the same app can also run in the browser.</p><p><b>We suggest:</b> the web version first, at a neutral address, and the Android app as an option for clients who want one.</p><p><b>We need from Abrihot:</b> agreement.</p></div></div>
-          <div class="r"><span class="k">11</span><div><b>How much sign-in?</b><p><b>From your documents:</b> sign-in is a barrier: avoid it or keep it to the minimum, and give information before asking for details.</p><p><b>We suggest:</b> anyone can read about the center and ask for the free screening with only a phone number. A phone code is needed only to see sessions and pay.</p><p><b>We need from Abrihot:</b> agreement.</p></div></div>
-          <div class="r"><span class="k">12</span><div><b>The least a client must give</b><p><b>From your documents:</b> collect only what is strictly needed, with no profile features.</p><p><b>We suggest:</b> a phone number and a first name or nickname to start. The full name only when a company pays or for a referral.</p><p><b>We need from Abrihot:</b> whether a nickname is enough until the first meeting.</p></div></div>
-          <div class="r"><span class="k">13</span><div><b>The neutral name</b><p><b>From your documents:</b> the page title, the name and the notices must not show what the service is.</p><p><b>We need from Abrihot:</b> the name to show in the browser tab, as the SMS sender and as the payment merchant. Is &quot;Abrihot&quot; itself discreet enough? The SMS sender name must be registered with the SMS provider, so it should be chosen early.</p></div></div>
-          <div class="r"><span class="k">14</span><div><b>PIN lock and sign-out</b><p><b>From your documents:</b> an optional PIN lock and sign-out after a time without use.</p><p><b>We suggest:</b> PIN optional, sign-out after a few minutes idle, and a quick exit button.</p><p><b>We need from Abrihot:</b> whether the PIN is optional or required, and after how many minutes the app signs out.</p></div></div>
-          <div class="r"><span class="k">15</span><div><b>What the client sees</b><p><b>From your documents:</b> the client sees the care information the center allows.</p><p><b>We suggest:</b> today the app shows the dates, the therapist and the fee, and never notes, plans or reports.</p><p><b>We need from Abrihot:</b> whether a client may also see the therapy plan or a progress evaluation when the therapist chooses to share it.</p></div></div>
-          <div class="r"><span class="k">16</span><div><b>The limits of confidentiality</b><p><b>From your documents:</b> the confidentiality and consent page explains what is kept private and its limits.</p><p><b>We need from Abrihot:</b> when staff must break confidentiality (for example risk of serious harm to self or others, abuse of a child, a court order), who decides, and the exact wording for the page.</p></div></div>
-          <div class="r"><span class="k">17</span><div><b>High risk at screening</b><p><b>We need from Abrihot:</b> whether the center may ask for an emergency contact when screening shows high risk, and who is called.</p></div></div>
-          <div class="r"><span class="k">18</span><div><b>When someone else pays</b><p><b>From your documents:</b> another person, a company or an insurer may pay. For a company, its name and TIN are collected.</p><p><b>We suggest:</b> the payer sees the date, the number of sessions and the amount. No therapist name, no service type, nothing clinical.</p><p><b>We need from Abrihot:</b> confirmation, and what the receipt should say.</p></div></div>
-          <div class="r"><span class="k">19</span><div><b>Referrals to hospital or medication partners</b><p><b>From your documents:</b> explicit permission before sharing anything with these partners.</p><p><b>We suggest:</b> a written or in-app permission for each referral, with a record of what was shared.</p><p><b>We need from Abrihot:</b> the list of partner hospitals and services.</p></div></div>
-          <div class="r"><span class="k">20</span><div><b>Keeping and deleting records</b><p><b>We need from Abrihot:</b> how long records are kept after a case closes, and whether a client may ask for them to be deleted. Abrihot's lawyer should confirm this under Ethiopian law.</p></div></div>
-          <div class="r"><span class="k">21</span><div><b>Where the data lives, and who at Lihiq may open it</b><p><b>From your documents:</b> written agreements with vendors who handle client data.</p><p><b>We suggest:</b> Lihiq support opens a client record only with Abrihot's written permission, and every opening is logged.</p><p><b>We need from Abrihot:</b> whether the data must stay inside Ethiopia, and who at Abrihot is told first if data ever leaks.</p></div></div>
-          <div class="r"><span class="k">22</span><div><b>Children in the app</b><p><b>From your documents:</b> the discussion points say parents control the child unit. The app architecture leaves children out of the first app.</p><p><b>We suggest:</b> adults first. Children come later through the parent's account, once the rules for the child's agreement and the parent's permission are written.</p><p><b>We need from Abrihot:</b> from what age a young person may speak to the therapist without the parent seeing it.</p></div></div>
-          <div class="r"><span class="k">23</span><div><b>Choosing the therapist</b><p><b>From your documents:</b> the discussion points: after screening, the client sets preferences and sees therapist profiles that match. The app architecture: the center reviews and approves the match.</p><p><b>We suggest:</b> the client gives preferences and sees the profiles of therapists who agree to one. The clinical director confirms the match.</p><p><b>We need from Abrihot:</b> which preferences must be met (language, gender, specialisation, age, in person or online) and which are only wishes, and which therapists agree to a public profile.</p></div></div>
-          <div class="r"><span class="k">24</span><div><b>Cancelling and credit</b><p><b>From your documents:</b> pay at least 24 hours before. A change more than 24 hours ahead becomes credit; less than 24 hours is not refunded. If the therapist misses a session, the client chooses a refund or a new session.</p><p><b>We suggest:</b> Lihiq keeps these as settings Abrihot can change.</p><p><b>We need from Abrihot:</b> whether a no-show counts like a late change, whether credit expires and when, and who approves a refund.</p></div></div>
-          <div class="r"><span class="k">25</span><div><b>Paying for several sessions</b><p><b>From your documents:</b> the price is per session. Payment can be upfront, monthly, or half now and half later.</p><p><b>We need from Abrihot:</b> whether these are ways to pay for a set of sessions, and how many sessions make a set.</p></div></div>
-          <div class="r"><span class="k">26</span><div><b>Rating each session</b><p><b>From your documents:</b> about four questions after every session (the Session Rating Scale), a separate review of the center, and a place to review the questions' wording.</p><p><b>We need from Abrihot:</b> whether Abrihot has a licence to use the Session Rating Scale in an app. If not, the center's own four questions until it does.</p></div></div>
+          <div class="r"><span class="k">11</span><div><b>Web app first, with the Android app as an option?</b><p>We suggest yes. Nothing to install, no icon on the phone.</p></div></div>
+          <div class="r"><span class="k">12</span><div><b>Sign-in only to see sessions and pay?</b><p>We suggest anyone can read about the center and ask for the free screening with just a phone number.</p></div></div>
+          <div class="r"><span class="k">13</span><div><b>Adults first, children later through the parent's account?</b><p>We suggest yes. From what age may a young person talk to the therapist without the parent seeing?</p></div></div>
+          <div class="r"><span class="k">14</span><div><b>Who picks the therapist?</b><p>We suggest the client gives preferences and the clinical director confirms. Which preferences are a must: language, gender, specialisation, age, online or in person?</p></div></div>
+          <div class="r"><span class="k">15</span><div><b>May the case manager also approve a change of therapist?</b><p>Today the clinical director does.</p></div></div>
+          <div class="r"><span class="k">16</span><div><b>Consent on paper or on a tablet?</b><p>We suggest paper first, recorded by the front desk.</p></div></div>
+          <div class="r"><span class="k">17</span><div><b>Online sessions by video?</b><p>We suggest in person only for now.</p></div></div>
+          <div class="r"><span class="k">18</span><div><b>Google Form and the Lihiq link side by side at first?</b><p>We suggest both for the first weeks, then only Lihiq.</p></div></div>
+          <div class="r"><span class="k">19</span><div><b>Rating each session: do you have a licence to use the Session Rating Scale in an app?</b><p>If not, we suggest your own four questions until you do.</p></div></div>
+        </div>
+        <h3>Money</h3>
+        <div class="road">
+          <div class="r"><span class="k">20</span><div><b>What is the session fee for each unit? Is the Child assessment free? Is RITP paid by session, package or month?</b><p>We need the price list.</p></div></div>
+          <div class="r"><span class="k">21</span><div><b>Are the 24-hour rules final?</b><p>Pay a day before. More than a day's notice becomes credit, less is not refunded. Does credit expire? Is a no-show the same as a late change?</p></div></div>
+          <div class="r"><span class="k">22</span><div><b>When the therapist misses a session, who approves the refund?</b><p>The client chooses a refund or a new session.</p></div></div>
+          <div class="r"><span class="k">23</span><div><b>Upfront, monthly, or half now and half later: is that paying for a set of sessions?</b><p>How many sessions make a set?</p></div></div>
+        </div>
+        <h3>Please send us</h3>
+        <div class="road">
+          <div class="r"><span class="k">24</span><div><b>A blank copy of the Google Form and the Adult and Child client trackers</b><p>So every field and column matches.</p></div></div>
+          <div class="r"><span class="k">25</span><div><b>The screening, assessment and referral forms</b><p>Until then Lihiq uses a simple result: concern, summary, risk, recommendation.</p></div></div>
+          <div class="r"><span class="k">26</span><div><b>One report you use today</b><p>So we match its layout.</p></div></div>
         </div>
       </section>
 
       <section id="interop" data-sec>
         <div class="sec-head">
-          <p class="eyebrow">08 · Hospitals and data sharing</p>
+          <p class="eyebrow">09 · Hospitals and data sharing</p>
           <h2>Separate hospitals, sign-in, and sharing data with other systems</h2>
           <p>Updated on 12 November 2026. This is on the test server now. Almost all of it works behind the screens, so what you see is small. Please press Ctrl+Shift+R once before testing so the new version loads.</p>
         </div>
@@ -771,7 +778,7 @@ footer { color: var(--muted); font-size: 14px; border-top: 1px solid var(--line)
 
       <section id="test" data-sec>
         <div class="sec-head">
-          <p class="eyebrow">09 · Test it yourself</p>
+          <p class="eyebrow">10 · Test it yourself</p>
           <h2>Twenty-one scenarios for your staff</h2>
           <p>Run these on the pilot system. Tick each step as you go, then mark the scenario Passed or Issue and add a note. Your ticks and notes stay in this browser only. Every scenario also has an automated version: the first fourteen passed on 16 October 2026, the patient app on 22 October 2026, free care on 26 October 2026, the four Abrihot scenarios on 9 November 2026, and the Abrihot client app on 20 November 2026.</p>
         </div>
@@ -793,7 +800,7 @@ footer { color: var(--muted); font-size: 14px; border-top: 1px solid var(--line)
 
       <section id="admin" data-sec>
         <div class="sec-head">
-          <p class="eyebrow">10 · Administrator</p>
+          <p class="eyebrow">11 · Administrator</p>
           <h2>What your administrator controls</h2>
           <p>These change how the hospital works, without a programmer. Each change is recorded in the audit trail.</p>
         </div>
@@ -824,7 +831,7 @@ footer { color: var(--muted); font-size: 14px; border-top: 1px solid var(--line)
 
       <section id="safety" data-sec>
         <div class="sec-head">
-          <p class="eyebrow">11 · Safety and records</p>
+          <p class="eyebrow">12 · Safety and records</p>
           <h2>How records and data are protected</h2>
         </div>
         <div class="duo">
@@ -849,7 +856,7 @@ footer { color: var(--muted); font-size: 14px; border-top: 1px solid var(--line)
 
       <section id="bahmni" data-sec>
         <div class="sec-head">
-          <p class="eyebrow">12 · Bahmni comparison</p>
+          <p class="eyebrow">13 · Bahmni comparison</p>
           <h2>164 Bahmni features, checked one by one</h2>
           <p>Bahmni is the open-source hospital system many Ethiopian hospitals know. This is every feature on its list, with where LihiqHIS stands today. Features marked <span class="extra">Lihiq only</span> are things Bahmni does not offer.</p>
         </div>
@@ -867,7 +874,7 @@ footer { color: var(--muted); font-size: 14px; border-top: 1px solid var(--line)
 
       <section id="next" data-sec>
         <div class="sec-head">
-          <p class="eyebrow">13 · Next steps</p>
+          <p class="eyebrow">14 · Next steps</p>
           <h2>What was added, what comes next, and the road to go-live</h2>
           <p>The first eight items were built and tested on 16 October 2026, the next two on 18 and 22 October, and the police hospital items on 26 October, each with its own automated tests. The test server went online on 3 November. On 13 November the separate hospital data was switched on for the test server, and the code review and more shared records moved ahead: the extra records are done and the lab and pharmacy code review is in progress. The rest are planned and depend on what the pilot needs and on the Ministry.</p>
         </div>
@@ -883,7 +890,7 @@ footer { color: var(--muted); font-size: 14px; border-top: 1px solid var(--line)
         <div class="callout"><b>Optional:</b> an SMS provider account turns on appointment reminders and critical-result texts.</div>
       </section>
 
-      <footer>LihiqHIS · Hospital operating system for Ethiopia · This page is updated as the work moves forward. Last update: 13 November 2026.</footer>
+      <footer>LihiqHIS · Hospital operating system for Ethiopia · This page is updated as the work moves forward. Last update: 12 December 2026.</footer>
     </div>
   </main>
 </div>

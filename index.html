@@ -232,6 +232,7 @@ footer { color: var(--muted); font-size: 14px; border-top: 1px solid var(--line)
       <a href="#testflow"><span class="n">05</span>How we test now</a>
       <a href="#inpatient"><span class="n">06</span>Inpatient flow</a>
       <a href="#therapy"><span class="n">07</span>Abrihot</a>
+      <a href="#abrihot-app-test"><span class="n">07b</span>Abrihot app test</a>
       <a href="#abrihot-questions"><span class="n">08</span>Abrihot questions</a>
       <a href="#interop"><span class="n">09</span>Hospitals and data sharing</a>
       <a href="#test"><span class="n">10</span>Test it yourself</a>
@@ -241,7 +242,7 @@ footer { color: var(--muted); font-size: 14px; border-top: 1px solid var(--line)
       <a href="#next"><span class="n">14</span>Next steps</a>
     </nav>
     <div class="rail-foot">
-      <span>Updated 14 December 2026</span>
+      <span>Updated 18 December 2026</span>
       <button class="theme-btn" id="theme-btn" type="button">Switch to dark</button>
     </div>
   </aside>
@@ -255,6 +256,7 @@ footer { color: var(--muted); font-size: 14px; border-top: 1px solid var(--line)
     <a href="#testflow">Test flow</a>
     <a href="#inpatient">Inpatient</a>
     <a href="#therapy">Abrihot</a>
+    <a href="#abrihot-app-test">Abrihot app test</a>
     <a href="#abrihot-questions">Abrihot questions</a>
     <a href="#test">Scenarios</a>
     <a href="#admin">Admin</a>
@@ -624,7 +626,8 @@ footer { color: var(--muted); font-size: 14px; border-top: 1px solid var(--line)
         </div>
 
         <div class="card" id="therapy-app"><h3>The client app (Android, for testing)</h3>
-          <p>Abrihot's clients can follow their care on their phone. The test app is an Android file (APK) that Abraham sends in the group, named <b>LihiqHIS-client-1.1.0.apk</b>. It connects to the test server, lihiq-tech.dev.</p>
+          <p>Abrihot's clients can follow their care on their phone. The test app is an Android file (APK) that Abraham sends in the group, now <b>LihiqHIS-client-1.2.0.apk</b> (18 December), which installs over 1.1.0. On any other phone, open <a href="https://lihiq-tech.dev/app/">lihiq-tech.dev/app</a> in the browser. It connects to the test server, lihiq-tech.dev.</p>
+          <p><b>New in 1.2.0:</b> the whole client app, step by step, is in <a href="#abrihot-app-test">Abrihot app test</a>.</p>
           <h4>Install it</h4>
           <ol>
             <li>Open the file on an Android phone, from Telegram or the Files app.</li>
@@ -655,7 +658,7 @@ footer { color: var(--muted); font-size: 14px; border-top: 1px solid var(--line)
             <li><b>Contact to a matched therapist:</b> front desk, clinical director and therapist.</li>
             <li><b>Sessions, payment, notes and the ending:</b> front desk, cashier, therapist and director.</li>
             <li><b>The online form, referral letter, coded names and the report.</b></li>
-            <li><b>The client app:</b> install it, register, sign in, pay, ask for another time and cancel. Front desk, therapist and a client with an Android phone.</li>
+            <li><b>The client app:</b> install it, register, sign in, pay, ask for another time and cancel. Front desk, therapist and a client with an Android phone. For version 1.2.0, follow <a href="#abrihot-app-test">Abrihot app test</a>, seven rounds with what you should see.</li>
           </ol>
           <p><b>Please note:</b> choose <b>Hospital with a therapy unit</b>, not Therapy center, while the hospital is also being tested. Every hospital desk then works as before; the front desk only gains Therapy cases on its menu. The option Therapy center is for a psychology center such as Abrihot, where all staff start on Therapy cases. Use made-up client names that start with TEST.</p>
           <p>For each scenario, tick the steps, mark Passed or Issue, and write what went wrong with a screenshot and the name of the person you were signed in as.</p>
@@ -664,6 +667,134 @@ footer { color: var(--muted); font-size: 14px; border-top: 1px solid var(--line)
         <div class="callout"><b>For the administrator:</b> Facility workflow, <b>Kind of facility</b>, choose Therapy center (a psychology center) or Hospital with a therapy unit (a hospital that also has one). Then set each unit's first step, session length and fee, whether a session is paid before, and whether consent comes first. The same page opens the online form and gives its link, and has the switch <b>New clients can register from the patient app</b>. In Access, create people as Clinical director, Therapist or Therapy center manager.</div>
 
         <div class="callout"><b>Questions for Abrihot</b> are all in one place now: <a href="#abrihot-questions">the next section</a>.</div>
+      </section>
+
+      <section id="abrihot-app-test" data-sec>
+        <div class="sec-head">
+          <p class="eyebrow">07b · Abrihot, testing the client app</p>
+          <h2>The client app, step by step: what the center does and what the client sees</h2>
+          <p>This is the new client app, version 1.2.0. It replaces the 1.1.0 file from 20 November. Two people test together. One sits at a laptop as the center (front desk, clinical director, therapist). The other holds a phone as a TEST client. After each step on the laptop, the phone shows the change. Each round below says what to press on each side and what you should see.</p>
+        </div>
+
+        <div class="duo">
+          <div class="card"><h3>Before you start (administrator, once)</h3><ol>
+            <li>Facility workflow, Kind of facility: keep <b>Hospital with a therapy unit</b>. The hospital desks keep working, and anyone with a therapy case gets the client app.</li>
+            <li>Same page, Therapy setup, Privacy and the online form: tick <b>New clients can register from the patient app</b>, and write the name clients see, for example <b>Appointments</b>, then Save name.</li>
+            <li>Therapy setup, Adult and Child units: session length, fee, <b>paid before</b> and <b>consent first</b> switched on.</li>
+            <li>Accounts: one front desk, one clinical director, one therapist. One person, one account.</li>
+          </ol></div>
+          <div class="card"><h3>Before each testing day</h3><ul>
+            <li>Laptop: open <a href="https://lihiq-tech.dev">lihiq-tech.dev</a> and press <b>Ctrl+Shift+R</b> once (Cmd+Shift+R on a Mac).</li>
+            <li>Phone, Android: install <b>LihiqHIS-client-1.2.0.apk</b> from the test group. Open it from Telegram and, if asked, allow install unknown apps for Telegram. It installs over 1.1.0.</li>
+            <li>Phone, any other: open <a href="https://lihiq-tech.dev/app/">lihiq-tech.dev/app</a> in Chrome or Safari. The same app, nothing to install.</li>
+            <li>Every test client's name starts with <b>TEST</b>, for example TEST Hanna.</li>
+            <li>Payments on the test server are test payments. No real money moves.</li>
+          </ul></div>
+        </div>
+
+        <div class="journey" aria-label="The client app test, in rounds">
+          <div class="j"><span class="dot">1</span><b>Arriving</b><span>Read about the center, ask for a free first meeting, get access, sign in.</span></div>
+          <div class="j"><span class="dot">2</span><b>First meeting</b><span>Booked by the director, then "first meeting done" without the result.</span></div>
+          <div class="j"><span class="dot">3</span><b>Match and consent</b><span>The therapist is named, the client reads and agrees in the app.</span></div>
+          <div class="j"><span class="dot">4</span><b>Sessions</b><span>Booked by the desk, paid in the app, changed, cancelled, or moved by the center.</span></div>
+          <div class="j"><span class="dot">5</span><b>Care, privacy, help</b><span>Requests the director decides, PIN and sign-out, help numbers, feedback.</span></div>
+        </div>
+
+        <div class="callout"><b>Quick start, 10 minutes:</b> sign in on the phone with the made-up client from 20 November, <b>abrihot.test@lihiq-tech.dev</b> (the password is in the test group). That person already has a case, a therapist and consent, so start at round 4: the front desk books new sessions for <b>TEST Client</b> and the phone shows them. Rounds 1 to 3 and 7 use a new TEST person and show the whole road from the first contact.</div>
+
+        <h3>Round 1. Arriving</h3>
+        <div class="table-wrap"><table>
+          <thead><tr><th>Step</th><th>Laptop (the center)</th><th>Phone (the client)</th><th>You should see</th></tr></thead>
+          <tbody>
+            <tr><td>1.1</td><td>Nothing yet.</td><td>Open the app. Tap <b>New here?</b> at the bottom.</td><td>The About page first: the two units, that the first meeting is free. No details asked yet.</td></tr>
+            <tr><td>1.2</td><td></td><td>Ask for a free first meeting: <b>For me</b>, a first name or nickname, a phone, the times that suit. Send.</td><td>"Thank you" and three steps saying what happens next. No date of birth, no ID asked.</td></tr>
+            <tr><td>1.3</td><td>Front desk: Therapy cases, <b>Online requests</b>. The request is marked <i>From the app</i>. Press <b>Make a case</b>.</td><td></td><td>The case is on the board as New.</td></tr>
+            <tr><td>1.4</td><td>Front desk: on the client's record, <b>Patient app access</b>: an email and a first password.</td><td>Sign in with that email and password.</td><td>Home greets the client by name and shows the journey: request sent, the center calls you, free first meeting.</td></tr>
+          </tbody>
+        </table></div>
+
+        <h3>Round 2. The first meeting</h3>
+        <div class="table-wrap"><table>
+          <thead><tr><th>Step</th><th>Laptop (the center)</th><th>Phone (the client)</th><th>You should see</th></tr></thead>
+          <tbody>
+            <tr><td>2.1</td><td>Clinical director: assign the screening to a therapist and book its time.</td><td>Pull down on Home to refresh.</td><td>A card with the date large, <b>Free</b>, who it is with, and "To change this time, call the center."</td></tr>
+            <tr><td>2.2</td><td>Therapist: write the screening result.</td><td>Refresh.</td><td>"First meeting done" and "The center is finding the right therapist for you". The result itself never shows in the app.</td></tr>
+          </tbody>
+        </table></div>
+
+        <h3>Round 3. Match and consent</h3>
+        <div class="table-wrap"><table>
+          <thead><tr><th>Step</th><th>Laptop (the center)</th><th>Phone (the client)</th><th>You should see</th></tr></thead>
+          <tbody>
+            <tr><td>3.1</td><td>Clinical director: match the therapist and the program.</td><td>Refresh.</td><td>"You're matched", the therapist's name, and a <b>Read and agree</b> button.</td></tr>
+            <tr><td>3.2</td><td></td><td>Tap <b>Read and agree</b>. Open each part: what stays private, when we must share, how your data is kept. Tick "I have read this and agree", then <b>Agree and continue</b>.</td><td>The button stays grey until the tick. Then "Thank you. The center has your consent." Home now says the center will book the first session.</td></tr>
+            <tr><td>3.3</td><td>Front desk: open the case, Consent.</td><td></td><td>"Signed by TEST Hanna, in the app" with the time. Booking sessions is now allowed.</td></tr>
+          </tbody>
+        </table></div>
+
+        <h3>Round 4. Sessions and paying</h3>
+        <div class="table-wrap"><table>
+          <thead><tr><th>Step</th><th>Laptop (the center)</th><th>Phone (the client)</th><th>You should see</th></tr></thead>
+          <tbody>
+            <tr><td>4.1</td><td>Front desk: book 4 weekly sessions.</td><td>Refresh.</td><td>A notice under Updates, and the next session on Home with the fee and "to pay by" a day before.</td></tr>
+            <tr><td>4.2</td><td></td><td>Tap <b>Pay</b>, choose Mobile wallet, pay.</td><td>A spinner then a tick, and "Paid" in green. Front desk sees the session as Paid.</td></tr>
+            <tr><td>4.3</td><td></td><td>On the next session: <b>Pay</b>, then <b>Someone else pays</b>. Choose <b>A company</b>, a company name and a 10-digit TIN. Send invoice.</td><td>The button stays grey until the TIN has 10 digits. Home then says "The center sends the invoice to ...", with no Pay button.</td></tr>
+            <tr><td>4.4</td><td>Front desk: open that session.</td><td></td><td>"Someone else pays", the company and its TIN: send them the invoice.</td></tr>
+            <tr><td>4.5</td><td></td><td>Sessions tab: Upcoming and Past.</td><td>Each session with one coloured word: To pay, Booked, Waiting, Paid, Attended, Missed.</td></tr>
+          </tbody>
+        </table></div>
+
+        <h3>Round 5. Changes</h3>
+        <div class="table-wrap"><table>
+          <thead><tr><th>Step</th><th>Laptop (the center)</th><th>Phone (the client)</th><th>You should see</th></tr></thead>
+          <tbody>
+            <tr><td>5.1</td><td></td><td><b>Another time</b>: pick days and times, send.</td><td>"You asked for another time" with a pulsing dot. The session stays as it is until the center moves it.</td></tr>
+            <tr><td>5.2</td><td>Front desk: the session shows <i>Asks for another time</i> with the days and times. Move it.</td><td>Refresh.</td><td>The new time on Home and a notice saying what changed.</td></tr>
+            <tr><td>5.3</td><td>Front desk: on another booked session press <b>Therapist can't come</b>.</td><td>Refresh.</td><td>"Change from the center", the therapist can't come, the payment is safe, and two choices: <b>New time</b> or <b>Refund</b>.</td></tr>
+            <tr><td>5.4</td><td>Front desk: the session shows the client's choice.</td><td>Choose New time and send.</td><td>New time waits for the desk, like 5.1. Refund cancels the session and the center returns the payment.</td></tr>
+            <tr><td>5.5</td><td></td><td>Open a session, <b>Cancel session</b>, pick a reason.</td><td>The sheet says what happens to the money: kept as credit more than a day before, not refunded later than that.</td></tr>
+          </tbody>
+        </table></div>
+
+        <h3>Round 6. Your care, privacy, help and feedback</h3>
+        <div class="table-wrap"><table>
+          <thead><tr><th>Step</th><th>Laptop (the center)</th><th>Phone (the client)</th><th>You should see</th></tr></thead>
+          <tbody>
+            <tr><td>6.1</td><td></td><td>Sessions tab, tap the therapy card. <b>Take a break</b>, add a note if you like, send.</td><td>Three choices (change therapist, take a break, end therapy) and "You never need to explain why." The row then says "Asked, waiting for the center".</td></tr>
+            <tr><td>6.2</td><td>Clinical director: the case shows <i>Asked from the app</i>. Write an answer and press <b>Act on it</b> (or <b>Not now</b>, which needs an answer).</td><td>Refresh.</td><td>The director's answer arrives under Updates. The front desk cannot decide it.</td></tr>
+            <tr><td>6.3</td><td></td><td>You tab: turn on <b>PIN lock</b>, choose 4 digits twice. Leave the app and come back.</td><td>Only the neutral name and the keypad.</td></tr>
+            <tr><td>6.4</td><td></td><td>Leave the app unused for 10 minutes with "Sign out when idle" on.</td><td>"Please sign in again" and "You were signed out to keep your information private."</td></tr>
+            <tr><td>6.5</td><td></td><td>You tab: switch to <b>አማርኛ</b>, and try Ethiopian dates.</td><td>The same screens in Amharic, ቀጠሮ for a session and ቴራፒ for the care.</td></tr>
+            <tr><td>6.6</td><td></td><td>You tab, <b>Help now</b>.</td><td>Emergency numbers, always reachable.</td></tr>
+            <tr><td>6.7</td><td>Clinical director: Therapy cases, <b>Feedback</b> tab.</td><td>You tab, <b>Feedback to the center</b>: pick Good, write a line, send.</td><td>The feedback is listed for the director. A therapist's account cannot open it.</td></tr>
+          </tbody>
+        </table></div>
+
+        <h3>Round 7. A child, with the parent's phone</h3>
+        <div class="table-wrap"><table>
+          <thead><tr><th>Step</th><th>Laptop (the center)</th><th>Phone (the parent)</th><th>You should see</th></tr></thead>
+          <tbody>
+            <tr><td>7.1</td><td>As in round 1, make the case in the Child unit and give access.</td><td>New here, <b>For my child</b>: the child's first name and age, the parent's name and phone.</td><td>Home in green, "For Abel".</td></tr>
+            <tr><td>7.2</td><td>Clinical director: book the assessment.</td><td>Refresh.</td><td>Assessment date, "You and Abel", what to bring, and that the center tells you the fee.</td></tr>
+            <tr><td>7.3</td><td>Result, then match with a program (Sessional or RITP) and a junior therapist.</td><td>Refresh.</td><td>"Assessment done", "Abel will start sessions", the program, the therapist and the junior therapist.</td></tr>
+            <tr><td>7.4</td><td></td><td><b>Read and agree</b>.</td><td>Two agreements: the parent's permission in the app, and the child asked in person by the therapist. Then <b>Give permission</b>.</td></tr>
+          </tbody>
+        </table></div>
+
+        <div class="duo">
+          <div class="card"><h3>Check on every screen</h3><ul>
+            <li>Nothing clinical shows in the app: no notes, no result, no plan, nothing the client told the front desk.</li>
+            <li>The phone and the browser tab show only the neutral name, never the center's real purpose.</li>
+            <li>A request never looks confirmed until the center confirms it.</li>
+            <li>Turn the internet off on the phone: the app keeps what it saved, says so in one slim line, and Pay waits.</li>
+          </ul></div>
+          <div class="card"><h3>When something goes wrong</h3><ul>
+            <li>Send to the test group: the round and step number (for example 5.3), the phone or the laptop, what you expected, what happened, the time, and a screenshot.</li>
+            <li>If the laptop looks old, press Ctrl+Shift+R. If the phone looks old, close the tab and open lihiq-tech.dev/app again.</li>
+          </ul></div>
+        </div>
+
+        <div class="callout"><b>Still drafts for Abrihot to confirm:</b> the consent wording, the emergency numbers on Help now (907 ambulance, 991 police), the payment methods and the name on the payment message, the neutral app name, and the Amharic of the new screens. Not built yet: therapist profiles and choosing a therapist, choosing a time from open slots, payment plans, the rating after a session, and resources from the therapist.</div>
       </section>
 
       <section id="abrihot-questions" data-sec>

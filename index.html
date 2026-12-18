@@ -679,9 +679,10 @@ footer { color: var(--muted); font-size: 14px; border-top: 1px solid var(--line)
         <div class="duo">
           <div class="card"><h3>Before you start (administrator, once)</h3><ol>
             <li>Facility workflow, Kind of facility: keep <b>Hospital with a therapy unit</b>. The hospital desks keep working, and anyone with a therapy case gets the client app.</li>
-            <li>Same page, Therapy setup, Privacy and the online form: tick <b>New clients can register from the patient app</b>, and write the name clients see, for example <b>Appointments</b>, then Save name.</li>
-            <li>Therapy setup, Adult and Child units: session length, fee, <b>paid before</b> and <b>consent first</b> switched on.</li>
-            <li>Accounts: one front desk, one clinical director, one therapist. One person, one account.</li>
+            <li>Same page, Privacy and the online form: tick <b>New clients can register from the patient app</b>, and write the name clients see, for example <b>Appointments</b>, then Save name.</li>
+            <li>Same page, Units and programs, Adult unit and Child unit: a <b>session fee</b> above 0 (for example 800 birr), <b>Paid before each session</b> and <b>Consent before the first session</b> ticked, then Save unit. The fee is 0 on the test server today, and with no fee there is nothing to pay in round 4.</li>
+            <li>Access: one front desk (Receptionist), one <b>Clinical director</b> and one <b>Therapist</b>. One person, one account. The test server has no clinical director yet, so create one.</li>
+            <li>Roles, Therapist: keep only <i>See the therapy case board</i> and <i>Record screening and assessment results</i>. Today it can also assign and match, so a therapist would see the director's buttons and the feedback.</li>
           </ol></div>
           <div class="card"><h3>Before each testing day</h3><ul>
             <li>Laptop: open <a href="https://lihiq-tech.dev">lihiq-tech.dev</a> and press <b>Ctrl+Shift+R</b> once (Cmd+Shift+R on a Mac).</li>
@@ -752,7 +753,7 @@ footer { color: var(--muted); font-size: 14px; border-top: 1px solid var(--line)
             <tr><td>5.2</td><td>Front desk: the session shows <i>Asks for another time</i> with the days and times. Move it.</td><td>Refresh.</td><td>The new time on Home and a notice saying what changed.</td></tr>
             <tr><td>5.3</td><td>Front desk: on another booked session press <b>Therapist can't come</b>.</td><td>Refresh.</td><td>"Change from the center", the therapist can't come, the payment is safe, and two choices: <b>New time</b> or <b>Refund</b>.</td></tr>
             <tr><td>5.4</td><td>Front desk: the session shows the client's choice.</td><td>Choose New time and send.</td><td>New time waits for the desk, like 5.1. Refund cancels the session and the center returns the payment.</td></tr>
-            <tr><td>5.5</td><td></td><td>Open a session, <b>Cancel session</b>, pick a reason.</td><td>The sheet says what happens to the money: kept as credit more than a day before, not refunded later than that.</td></tr>
+            <tr><td>5.5</td><td></td><td>Open a session, <b>Cancel session</b>, pick a reason.</td><td>If it was paid, the sheet says what happens to the payment: more than a day away it is kept for a later session, less than a day away it cannot be refunded.</td></tr>
           </tbody>
         </table></div>
 
@@ -766,7 +767,7 @@ footer { color: var(--muted); font-size: 14px; border-top: 1px solid var(--line)
             <tr><td>6.4</td><td></td><td>Leave the app unused for 10 minutes with "Sign out when idle" on.</td><td>"Please sign in again" and "You were signed out to keep your information private."</td></tr>
             <tr><td>6.5</td><td></td><td>You tab: switch to <b>አማርኛ</b>, and try Ethiopian dates.</td><td>The same screens in Amharic, ቀጠሮ for a session and ቴራፒ for the care.</td></tr>
             <tr><td>6.6</td><td></td><td>You tab, <b>Help now</b>.</td><td>Emergency numbers, always reachable.</td></tr>
-            <tr><td>6.7</td><td>Clinical director: Therapy cases, <b>Feedback</b> tab.</td><td>You tab, <b>Feedback to the center</b>: pick Good, write a line, send.</td><td>The feedback is listed for the director. A therapist's account cannot open it.</td></tr>
+            <tr><td>6.7</td><td>Clinical director: Therapy cases, <b>Feedback</b> tab.</td><td>You tab, <b>Feedback to the center</b>: pick Good, write a line, send.</td><td>It appears under Feedback for the director. A therapist does not see the Feedback tab.</td></tr>
           </tbody>
         </table></div>
 
@@ -786,7 +787,7 @@ footer { color: var(--muted); font-size: 14px; border-top: 1px solid var(--line)
             <li>Nothing clinical shows in the app: no notes, no result, no plan, nothing the client told the front desk.</li>
             <li>The phone and the browser tab show only the neutral name, never the center's real purpose.</li>
             <li>A request never looks confirmed until the center confirms it.</li>
-            <li>Turn the internet off on the phone: the app keeps what it saved, says so in one slim line, and Pay waits.</li>
+            <li>Turn the internet off on the phone: the app keeps showing what it saved, with one slim Offline line at the top.</li>
           </ul></div>
           <div class="card"><h3>When something goes wrong</h3><ul>
             <li>Send to the test group: the round and step number (for example 5.3), the phone or the laptop, what you expected, what happened, the time, and a screenshot.</li>

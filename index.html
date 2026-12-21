@@ -709,8 +709,8 @@ footer { color: var(--muted); font-size: 14px; border-top: 1px solid var(--line)
           <tbody>
             <tr><td>1.1</td><td>Nothing yet.</td><td>Open the app. Tap <b>New here?</b> at the bottom.</td><td>The About page first: the two units, that the first meeting is free. No details asked yet.</td></tr>
             <tr><td>1.2</td><td></td><td>Ask for a free first meeting: <b>For me</b>, a first name or nickname, a phone, the times that suit. Send.</td><td>"Thank you" and three steps saying what happens next. No date of birth, no ID asked.</td></tr>
-            <tr><td>1.3</td><td>Front desk: Therapy cases, <b>Online requests</b>. The request is marked <i>From the app</i>. Press <b>Make a case</b>.</td><td></td><td>The case is on the board as New.</td></tr>
-            <tr><td>1.4</td><td>Front desk: on the client's record, <b>Patient app access</b>: an email and a first password.</td><td>Sign in with that email and password.</td><td>Home greets the client by name and shows the journey: request sent, the center calls you, free first meeting.</td></tr>
+            <tr><td>1.3</td><td>Front desk: Therapy cases, <b>Online requests</b>. The request is marked <i>From the app</i>. Press <b>Make a case</b>. A New contact form opens: fill father's name, grandfather's name, sex and date of birth (all required), then <b>Save contact</b>.</td><td></td><td>The case is on the board as New.</td></tr>
+            <tr><td>1.4</td><td>Front desk: on the client's record, <b>Patient app access</b>: an email and a first password. The request card may say to give access by phone code; on the test server use email, because no SMS is sent.</td><td>Press <i>Sign in with email instead</i> and use that email and password.</td><td>Home greets the client by name and shows the journey: request sent, the center calls you, free first meeting.</td></tr>
           </tbody>
         </table></div>
 
@@ -1174,7 +1174,7 @@ const SCENARIOS = [
   { t: 'Abrihot: the client app', who: 'Administrator, front desk, therapist or director, a client with an Android phone · about 25 minutes', steps: [
     'Install the file LihiqHIS-client-1.1.0.apk on an Android phone (see The client app in the Abrihot section) and open it.',
     'Administrator: on Facility workflow, tick "New clients can register from the patient app". On the phone: press Register, choose For my child, fill in the child and the parent, pick Weekday afternoons and send.',
-    'Front desk: open Online requests. The request says From the app. Press Make a case.',
+    'Front desk: open Online requests. The request says From the app. Press Make a case, fill father\'s name, grandfather\'s name, sex and date of birth, and Save contact.',
     'Front desk: on a client\'s record, give app access by email and password, or with Phone code only (ask Abraham for the code on the test server). On the phone: sign in.',
     'Front desk or therapist: book a session with a fee. On the phone: the next session is on Home with its fee. Press Pay, choose telebirr and pay.',
     'On the phone: open the session, press Ask for another time, pick Weekday mornings and send. Front desk: open the session, see the ask, and move it. On the phone: see the notice with the new time.',
